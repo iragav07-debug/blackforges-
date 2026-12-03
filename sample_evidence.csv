@@ -1,0 +1,5 @@
+timestamp,event_type,username,source_ip,details
+2026-12-03T17:12:00+05:30,login,student01,192.0.2.15,Successful login
+2026-12-03T17:13:00+05:30,authentication,unknown,203.0.113.66,Failed login from demo IOC address
+2026-12-03T17:14:00+05:30,process,unknown,203.0.113.66,scheduled task created in C:\\Users\\Public\\Temp\\demo.exe
+2026-12-03T17:15:00+05:30,authentication,student02,192.0.2.25,Failed login: invalid password
